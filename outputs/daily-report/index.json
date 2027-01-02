@@ -1,6 +1,13 @@
 {
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "reports": [
+    {
+      "date": "2027-01-02",
+      "file": "2027-01-02.md",
+      "total_items": 0,
+      "valid_items": 0,
+      "top_category": "none"
+    },
     {
       "date": "2027-01-01",
       "file": "2027-01-01.md",
@@ -620,13 +627,6 @@
     {
       "date": "2026-10-03",
       "file": "2026-10-03.md",
-      "total_items": 0,
-      "valid_items": 0,
-      "top_category": "none"
-    },
-    {
-      "date": "2026-10-02",
-      "file": "2026-10-02.md",
       "total_items": 0,
       "valid_items": 0,
       "top_category": "none"
